@@ -574,6 +574,14 @@ In internal tests on anonymized scanned contracts, forms, declarations, and UI s
 
 These results are directional rather than a public benchmark suite. The corpus is not included in this repository, and future benchmark fixtures should use synthetic or public-domain documents only.
 
+## About the author
+
+Built by **Adrian Wołczuk**, a Staff Product Engineer with 15+ years of experience working for Apple, CGI, KPMG, and Acxiom.
+
+Based in Warsaw, I’m open to remote **Staff Engineer** and **Founding Engineer** roles with teams in Europe and the US.
+
+[Portfolio](https://wolczuk.pl/en) · [LinkedIn](https://www.linkedin.com/in/adrianwolczuk/) · [GitHub](https://github.com/woladi)
+
 ## License
 
 MIT
